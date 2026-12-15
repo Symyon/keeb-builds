@@ -1,0 +1,8 @@
+# Local only: voiceover audio and video
+sweep-voice/
+
+# Downloaded archives
+*.zip
+
+# macOS
+.DS_Store
