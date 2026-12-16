@@ -7,6 +7,7 @@ No diodes, no LEDs, no battery.
 - Parts with shop links: [PARTS.md](PARTS.md)
 - Starter keymap: [keymaps/starter](keymaps/starter)
 - Ready-made firmware: [firmware](firmware)
+- Wireless version (episode 2, nice!nano and ZMK): [wireless](wireless)
 - The Sweep itself (PCB files, by David Barr, based on Pierre Chevalier's Ferris): https://github.com/davidphilipbarr/Sweep
 
 ## 1. Know the board
