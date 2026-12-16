@@ -1,5 +1,6 @@
 # Local only: voiceover audio and video
 sweep-voice/
+videos/
 
 # Downloaded archives
 *.zip
