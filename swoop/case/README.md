@@ -8,6 +8,9 @@ the wireless version and have no TRRS opening; this one is for the wired build i
 - Source: [source/tray.py](source/tray.py) (Python with shapely and trimesh). The outline and holes come from the
   Swoop MX v2.2 files by Jim Merricks White (Solderpad Hardware License 2.1).
 
+**Print the two STL files.** `source/tray.py` is for reference only: it needs a helper file (`swoopgeo.py`) that
+isn't in this repo, so it won't run on its own.
+
 **This is an untested example.** It was made from the board files, not test-printed. Print one half first and check
 the fit before printing the other.
 
