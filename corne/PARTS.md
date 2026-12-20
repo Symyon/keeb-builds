@@ -28,8 +28,8 @@ Amazon as backup. Listings, prices and stock change, so check each one before yo
 - Make your own: order the board and plates from the v3 files in https://github.com/foostan/crkbd (tag v3-final;
   the gerbers are attached to its corne-cherry v3 releases).
 - Case / plates: AliExpress Corne v3 sandwich case, acrylic + FR4:
-  https://www.aliexpress.com/i/3256810020786826.html ; eBay Corne v3 acrylic stacked case with tilt:
-  https://www.ebay.com/itm/197533562442
+  https://www.aliexpress.com/i/3256810020786826.html ; eBay (search) Corne v3 acrylic stacked case with tilt:
+  https://www.ebay.com/sch/i.html?_nkw=corne+v3+acrylic+case
 
 ## 2. Kailh MX hotswap sockets, CPG151101S11
 
@@ -108,6 +108,6 @@ Reset button: 2-pin through-hole tact switch, pins 6.5 mm apart (the small 6 x 3
 28 x M2 4 mm screws, 8 rubber feet, 1 USB-C data cable.
 - eBay M2 brass standoffs, 3-40 mm (has 7, 8 and 9 mm): https://www.ebay.com/itm/174098227884
 - Amazon.com 270-pc M2 standoff + screw kit: https://www.amazon.com/dp/B08V4H6JX6
-- M2 x 4 mm screws: eBay 100 pcs: https://www.ebay.com/itm/236825054304
-- Rubber feet: eBay 100 pcs: https://www.ebay.com/itm/405923463475
+- M2 x 4 mm screws: eBay (search) 100 pcs: https://www.ebay.com/sch/i.html?_nkw=m2+x+4mm+screws+100pcs
+- Rubber feet: eBay (search) 100 pcs: https://www.ebay.com/sch/i.html?_nkw=self+adhesive+rubber+feet+bumpers
 - USB-C data cable: Amazon.com Anker 2-pack: https://www.amazon.com/dp/B07DD5YHMH
