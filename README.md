@@ -5,3 +5,4 @@ Build files for my split keyboard build videos: written steps, parts lists with 
 - [ferris-sweep](ferris-sweep): Ferris Sweep Bling LP, wired (episode 1)
 - [ferris-sweep/wireless](ferris-sweep/wireless): Ferris Sweep Bling LP, wireless with nice!nano and ZMK (episode 2)
 - [swoop](swoop): Swoop MX, wired with QMK and an RP2040 or Pro Micro controller (episode 3)
+- [corne](corne): Corne v3 MX, wired with QMK and an RP2040 or Pro Micro controller, 42 or 36 keys (episode 4)
