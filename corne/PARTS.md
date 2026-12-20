@@ -35,7 +35,7 @@ Amazon as backup. Listings, prices and stock change, so check each one before yo
 
 **Qty:** 42 + spares (same part as the Swoop episode).
 - AliExpress: https://www.aliexpress.us/item/3256805961019213.html
-- eBay, 50 pcs: https://www.ebay.com/itm/365993933282
+- eBay (search): https://www.ebay.com/sch/i.html?_nkw=kailh+mx+hotswap+socket+CPG151101
 - Amazon.com, 50 pcs: https://www.amazon.com/dp/B0BVH6M5FP
 
 ## 3. Diodes, 1N4148W, SOD-123 (surface mount only on this board)
@@ -52,7 +52,7 @@ Amazon as backup. Listings, prices and stock change, so check each one before yo
 **Check:** avoid switches listed as "thin pins". 3-pin or 5-pin both fit hotswap boards.
 - AliExpress, Akko 45-pc 5-pin packs: https://www.aliexpress.us/item/3256807074300198.html
 - Amazon.com, Akko Starlit 5-pin: https://www.amazon.com/dp/B0DRJCM34Q
-- Keycaps: eBay XDA blank PBT 142 keys (full sets include 1.5u): https://www.ebay.com/itm/197713841530 ;
+- Keycaps: eBay XDA blank PBT 142 keys (search) (full sets include 1.5u): https://www.ebay.com/sch/i.html?_nkw=xda+pbt+keycaps+blank+142 ;
   AliExpress XDA set for split boards (check 1.5u count): https://www.aliexpress.com/item/1005005787350441.html ;
   Amazon.com XDA 142 keys: https://www.amazon.com/dp/B06XSHK528
 
