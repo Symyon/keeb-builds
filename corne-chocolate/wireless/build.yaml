@@ -1,0 +1,15 @@
+# Corne Chocolate v2.1 wireless (nice!nano v2), ZMK v0.3. Episode 5 starter config.
+# Left half is the central: ZMK Studio is on there only.
+---
+include:
+  - board: nice_nano_v2
+    shield: corne_left
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    artifact-name: corne_chocolate_left
+  - board: nice_nano_v2
+    shield: corne_right
+    artifact-name: corne_chocolate_right
+  - board: nice_nano_v2
+    shield: settings_reset
+    artifact-name: settings_reset
