@@ -123,8 +123,7 @@ includes them is easiest. If you use another length, test-fit one half first: th
 
 Pick one made for the low-profile Corne, with a TRRS opening (wired) and a screen window if you fitted screens.
 Five-column version if you snapped off the outer columns. Check the model's own notes before you print.
-- Printables, "Minimalist Corne Choc Case" by Xotion: the author's board is a Corne Chocolate v2.1; no screen window
- : https://www.printables.com/model/994381-minimalist-corne-choc-case
+- Printables, "Minimalist Corne Choc Case" by Xotion: the author's board is a Corne Chocolate v2.1; no screen window: https://www.printables.com/model/994381-minimalist-corne-choc-case
 - Printables, "Corne Mini Choc Case" by Nate Cox (the model the one above remixes): a 3x5 case with cutouts for the
   controller, reset switch and TRRS jack; board version not stated: https://www.printables.com/model/294719-corne-mini-choc-case
 
