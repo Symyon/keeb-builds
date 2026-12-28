@@ -7,3 +7,4 @@ Build files for my split keyboard build videos: written steps, parts lists with 
 - [swoop](swoop): Swoop MX, wired with QMK and an RP2040 or Pro Micro controller (episode 3)
 - [corne](corne): Corne v3 MX, wired with QMK and an RP2040 or Pro Micro controller, 42 or 36 keys (episode 4)
 - [corne-chocolate](corne-chocolate): Corne Chocolate v2.1, low profile, wired with QMK (optional wireless with ZMK), 42 or 36 keys (episode 5)
+- [sofle-rgb](sofle-rgb): Sofle RGB v2.1, MX hotswap, wired, with knobs (episode 6)
