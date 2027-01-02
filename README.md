@@ -10,3 +10,4 @@ Build files for my split keyboard build videos: written steps, parts lists with 
 - [sofle-rgb](sofle-rgb): Sofle RGB v2.1, MX hotswap, wired, with knobs (episode 6)
 - [kyria](kyria): Kyria rev3, MX hotswap, wired, with knobs (episode 7)
 - [lily58-pro](lily58-pro): Lily58 Pro, MX hotswap, wired, with optional screens and underglow (episode 8)
+- [totem](totem): Totem (original, rev 0.3), wireless, Choc v1 hotswap, two XIAO nRF52840, ZMK, with a short wired section (episode 9)
